@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# Large Media Files
+*.mp4
+*.mkv
+*.avi
+*.mov
+
+# IDEs
+.vscode/
+.idea/
+*.swp
